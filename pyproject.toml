@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seomd"
+version = "0.1.0"
+description = "Validator for SEO action briefs (seo-md-spec)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT (code), CC BY 4.0 (spec)"}
+authors = [{name = "Prediict"}]
+keywords = ["seo", "markdown", "ai-agents", "search-console", "validator"]
+
+[project.urls]
+Homepage = "https://github.com/prediict/seo-md-spec"
+Specification = "https://github.com/prediict/seo-md-spec/blob/main/SPEC.md"
+
+[project.scripts]
+seomd = "seomd.cli:main"
+
+[tool.setuptools]
+packages = ["seomd"]
