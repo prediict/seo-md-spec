@@ -1,0 +1,6 @@
+- id: seomd
+  name: seomd (SEO action briefs)
+  description: Validates SEO action briefs against seo-md-spec.
+  entry: seomd
+  language: python
+  files: \.md$
