@@ -35,7 +35,7 @@ target:
 evidence:
   source: [search-console]
   period: 2026-09-01/2026-11-30
-...
+# ...other fields: title, language, scope, priority, created
 ---
 
 ## Why
